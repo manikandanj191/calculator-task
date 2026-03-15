@@ -1,0 +1,44 @@
+
+
+alert("welcome to console based calculator site")
+
+let choice = prompt(
+    "select your choice : \n" +
+    "1. addition \n" +
+     "2. subtraction \n" +
+     "3. multiplication \n" +
+     "4. division \n"
+)
+
+let num1 = Number( prompt("enter your first no"))
+let num2 = Number ( prompt("enter your second no") )
+
+let result;
+
+if (choice ==1){
+    result = num1+num2
+      
+}
+
+else if(choice==2){
+    result = num1 - num2
+     
+}
+
+else if (choice==3){
+    result = num1 * num2
+  
+}
+
+else if(choice ==4){
+    result = num1/num2
+     
+}
+
+else {
+    
+    console.log("invalid no")
+
+}
+
+console.log(result)
